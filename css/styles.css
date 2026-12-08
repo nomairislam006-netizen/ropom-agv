@@ -2,26 +2,26 @@
    Warm Editorial & Signal Coral — Design Tokens
    ========================================================================== */
 :root {
-  /* Surfaces & Borders */
-  --bg-canvas: #F6F5F0;
-  --bg-surface: #FFFFFF;
-  --bg-subtle: #ECEAE2;
-  --border-ink: #111111;
-  --border-muted: #DCD8CE;
+  /* Surfaces & Borders (#4C241C Canvas) */
+  --bg-canvas: #4C241C;
+  --bg-surface: #3A1B15;
+  --bg-subtle: #5D2E24;
+  --border-ink: #7A4033;
+  --border-muted: #663429;
 
   /* Ink */
-  --ink-primary: #111111;
-  --ink-secondary: #525252;
-  --ink-muted: #737373;
+  --ink-primary: #F5EFEA;
+  --ink-secondary: #DFCCC4;
+  --ink-muted: #B89A90;
 
-  /* Signal Coral Accent */
-  --accent-coral: #FF4D2D;
-  --accent-coral-hover: #E03E20;
-  --accent-coral-soft: rgba(255, 77, 45, 0.1);
+  /* Primary Accent (#F8B400) */
+  --accent-coral: #F8B400;
+  --accent-coral-hover: #FFC833;
+  --accent-coral-soft: rgba(248, 180, 0, 0.16);
 
   /* Editorial Shadows & Radius */
-  --shadow-offset: 4px 4px 0 #111111;
-  --shadow-offset-sm: 3px 3px 0 #111111;
+  --shadow-offset: 4px 4px 0 #F8B400;
+  --shadow-offset-sm: 3px 3px 0 #F8B400;
   --radius-sm: 4px;
   --radius-md: 8px;
 
@@ -164,9 +164,9 @@ ol {
 }
 
 .nav-link.is-active {
-  color: #FFFFFF;
+  color: #29120D;
   background-color: var(--accent-coral);
-  border-color: var(--border-ink);
+  border-color: var(--accent-coral);
 }
 
 .nav-toggle {
@@ -292,7 +292,8 @@ ol {
 
 .btn-primary {
   background-color: var(--accent-coral);
-  color: #FFFFFF;
+  border-color: var(--accent-coral);
+  color: #29120D;
 }
 
 .btn-primary:hover,
@@ -383,8 +384,9 @@ ol {
   align-items: center;
   justify-content: space-between;
   padding: 0.85rem 1.25rem;
-  background-color: var(--ink-primary);
-  color: #FFFFFF;
+  background-color: #29120D;
+  border-bottom: 1px solid var(--border-ink);
+  color: var(--ink-primary);
   font-family: var(--font-mono);
   font-size: 0.78rem;
 }
@@ -484,7 +486,7 @@ ol {
 }
 
 .highlight-column:hover {
-  background-color: rgba(255, 255, 255, 0.7);
+  background-color: rgba(255, 255, 255, 0.04);
 }
 
 .highlight-column__num {
@@ -556,7 +558,7 @@ ol {
   margin: 0;
   padding: 1.35rem 1.5rem;
   background-color: var(--bg-subtle);
-  border-left: 4px solid var(--border-ink);
+  border-left: 4px solid var(--accent-coral);
   font-family: var(--font-display);
   font-size: 1.15rem;
   font-weight: 600;
@@ -607,17 +609,18 @@ ol {
   color: var(--ink-secondary);
 }
 
-/* Inverted Carbon Dossier Sidebar */
+/* Inverted Deep Espresso Dossier Sidebar */
 .about-dossier {
-  background-color: var(--ink-primary);
-  color: #F6F5F0;
+  background-color: #29120D;
+  color: var(--ink-primary);
+  border: 1px solid var(--border-ink);
   border-radius: var(--radius-md);
   padding: 2rem;
   box-shadow: 6px 6px 0 var(--accent-coral);
 }
 
 .about-dossier h2 {
-  color: #FFFFFF;
+  color: var(--ink-primary);
   margin-block: 0.35rem 0.25rem;
   font-size: 1.45rem;
 }
@@ -634,7 +637,7 @@ ol {
 
 .facts-item {
   padding-bottom: 0.85rem;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  border-bottom: 1px solid var(--border-muted);
 }
 
 .facts-item:last-child {
@@ -655,7 +658,7 @@ ol {
   margin: 0;
   font-size: 0.95rem;
   font-weight: 600;
-  color: #FFFFFF;
+  color: var(--ink-primary);
 }
 
 .about-dossier__actions {
@@ -667,12 +670,12 @@ ol {
 
 .about-dossier .btn-secondary {
   background-color: transparent;
-  color: #FFFFFF;
-  border-color: rgba(255, 255, 255, 0.35);
+  color: var(--ink-primary);
+  border-color: var(--border-ink);
 }
 
 .about-dossier .btn-secondary:hover {
-  background-color: rgba(255, 255, 255, 0.1);
+  background-color: var(--bg-subtle);
   box-shadow: 3px 3px 0 var(--accent-coral);
 }
 
@@ -780,7 +783,8 @@ ol {
 
 .filter-pill.is-active {
   background-color: var(--accent-coral);
-  color: #FFFFFF;
+  border-color: var(--accent-coral);
+  color: #29120D;
 }
 
 .projects-count {
@@ -846,15 +850,15 @@ ol {
   justify-content: space-between;
   padding: 1.25rem 1.35rem;
   min-height: 92px;
-  background-color: var(--bg-canvas);
-  background-image: radial-gradient(rgba(17, 17, 17, 0.14) 1px, transparent 1px);
+  background-color: #421F18;
+  background-image: radial-gradient(rgba(245, 239, 234, 0.14) 1px, transparent 1px);
   background-size: 14px 14px;
   border-bottom: 1px solid var(--border-muted);
 }
 
 .project-frame__banner--featured {
-  background-color: #FFF2EE;
-  background-image: radial-gradient(rgba(255, 77, 45, 0.24) 1px, transparent 1px);
+  background-color: #572920;
+  background-image: radial-gradient(rgba(248, 180, 0, 0.32) 1px, transparent 1px);
 }
 
 .project-frame__watermark {
@@ -862,7 +866,7 @@ ol {
   font-size: 2.5rem;
   font-weight: 700;
   line-height: 0.9;
-  color: rgba(17, 17, 17, 0.14);
+  color: rgba(245, 239, 234, 0.14);
 }
 
 .project-frame__body {
@@ -908,17 +912,19 @@ ol {
   padding: 0.48rem 0.95rem;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border-ink);
-  background-color: var(--ink-primary);
-  color: #FFFFFF;
+  background-color: var(--bg-subtle);
+  color: var(--ink-primary);
   font-size: 0.84rem;
   font-weight: 600;
   cursor: pointer;
-  transition: background-color var(--transition-fast);
+  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
 }
 
 .project-detail-btn:hover,
 .project-detail-btn:focus-visible {
   background-color: var(--accent-coral);
+  border-color: var(--accent-coral);
+  color: #29120D;
 }
 
 .project-live-link {
@@ -951,7 +957,7 @@ ol {
 .project-modal__backdrop {
   position: absolute;
   inset: 0;
-  background-color: rgba(17, 17, 17, 0.65);
+  background-color: rgba(0, 0, 0, 0.78);
 }
 
 .project-modal__dialog {
@@ -962,7 +968,7 @@ ol {
   border-radius: var(--radius-md);
   background-color: var(--bg-surface);
   border: 1px solid var(--border-ink);
-  box-shadow: 6px 6px 0 var(--border-ink);
+  box-shadow: 6px 6px 0 var(--accent-coral);
 }
 
 .project-modal__close {
@@ -978,13 +984,14 @@ ol {
   font-size: 1.35rem;
   line-height: 1;
   cursor: pointer;
-  transition: background-color var(--transition-fast), color var(--transition-fast);
+  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
 }
 
 .project-modal__close:hover,
 .project-modal__close:focus-visible {
   background-color: var(--accent-coral);
-  color: #FFFFFF;
+  border-color: var(--accent-coral);
+  color: #29120D;
 }
 
 .project-modal__meta {
@@ -1040,20 +1047,17 @@ ol {
 }
 
 .contact-strip--coral {
-  background-color: #FFF2EE;
+  background-color: #572920;
+  border-color: rgba(248, 180, 0, 0.55);
 }
 
 .contact-strip--dark {
-  background-color: var(--ink-primary);
-  color: #FFFFFF;
+  background-color: #29120D;
+  color: var(--ink-primary);
 }
 
 .contact-strip--dark .contact-tile__label {
-  color: rgba(255, 255, 255, 0.65);
-}
-
-.contact-strip--dark .contact-tile__value {
-  color: #FFFFFF;
+  color: var(--ink-muted);
 }
 
 .contact-strip--dark .inline-link {
@@ -1102,20 +1106,21 @@ ol {
   height: 2.75rem;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border-ink);
-  background-color: var(--bg-surface);
+  background-color: var(--bg-subtle);
   color: var(--ink-primary);
   flex-shrink: 0;
 }
 
 .contact-strip--dark .contact-tile__icon {
-  background-color: #1F1F1F;
-  border-color: rgba(255, 255, 255, 0.25);
+  background-color: #3A1B15;
+  border-color: var(--border-ink);
   color: var(--accent-coral);
 }
 
 .contact-strip--coral .contact-tile__icon {
   background-color: var(--accent-coral);
-  color: #FFFFFF;
+  border-color: var(--accent-coral);
+  color: #29120D;
 }
 
 .contact-tile__title {
@@ -1126,7 +1131,7 @@ ol {
 }
 
 .contact-strip--dark .contact-tile__title {
-  color: #FFFFFF;
+  color: var(--ink-primary);
 }
 
 .contact-tile__actions {
@@ -1143,18 +1148,19 @@ ol {
   padding: 0.46rem 0.95rem;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border-ink);
-  background-color: var(--bg-surface);
+  background-color: var(--bg-subtle);
   color: var(--ink-primary);
   font-size: 0.84rem;
   font-weight: 600;
   cursor: pointer;
-  transition: background-color var(--transition-fast), color var(--transition-fast);
+  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
 }
 
 .copy-btn:hover,
 .copy-btn:focus-visible {
   background-color: var(--accent-coral);
-  color: #FFFFFF;
+  border-color: var(--accent-coral);
+  color: #29120D;
 }
 
 .contact-sheet {
@@ -1254,9 +1260,9 @@ ol {
   z-index: 1300;
   padding: 0.75rem 1.15rem;
   border-radius: var(--radius-sm);
-  background-color: var(--ink-primary);
-  color: #FFFFFF;
-  border: 1px solid var(--border-ink);
+  background-color: #29120D;
+  color: var(--accent-coral);
+  border: 1px solid var(--accent-coral);
   box-shadow: var(--shadow-offset-sm);
   font-family: var(--font-mono);
   font-size: 0.82rem;
